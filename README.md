@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://glzalomateo.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+from+Spain;Tech+%26+Innovation+at+START+Global;Java+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go+%C2%B7+Solidity;Hackathons%3A+ETHGlobal+Brussels%2C+START+Hack" alt="Full-stack developer from Spain, Tech &amp; Innovation at START Global" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+from+Spain;Tech+%26+Innovation+at+START+Global" alt="Full-stack developer from Spain, Tech &amp; Innovation at START Global" />
   </a>
 </p>
 
