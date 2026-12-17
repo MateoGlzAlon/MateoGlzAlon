@@ -1,21 +1,67 @@
-<h1 align="center">Hi 👋, I'm Mateo</h1>
-<h3 align="center">A sofware developer from Spain</h3>
+<h1 align="center">Hey, I'm Mateo 👋</h1>
 
-- 🔭 I’m currently working on **my personal projects**
-
-- 🌱 I’m currently learning **blockchain and web3**
-
-- 👯 I’m looking to collaborate on **full stack development projects**
-
-- 👨‍💻 All of my projects are available at [glzalomateo.dev](glzalomateo.dev)
-
-- 📫 How to reach me **glzalomateo@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/glzalomateo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="glzalomateo" height="30" width="40" /></a>
-<a href="https://twitter.com/_matteoglz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_matteoglz" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://glzalomateo.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+from+Spain;Tech+%26+Innovation+at+START+Global;Java+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go+%C2%B7+Solidity;Hackathons%3A+ETHGlobal+Brussels%2C+START+Hack" alt="Full-stack developer from Spain, Tech &amp; Innovation at START Global" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://glzalomateo.dev">glzalomateo.dev</a> ·
+  <a href="https://www.linkedin.com/in/glzalomateo/">LinkedIn</a> ·
+  <a href="mailto:glzalomateo@gmail.com">glzalomateo@gmail.com</a>
+</p>
+
+### 🔭 Now
+
+- 🎓 MSc Computer Science at the University of St. Gallen (HSG)
+- 🛠️ Tech & Innovation at [START Global](https://startglobal.org), working on the [website](https://startglobal.org), the [volunteer platform](https://volunteer.startglobal.org) and the automations behind them
+
+> Most of my day-to-day work lives in private org repos.
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**RaiseHub**](https://github.com/MateoGlzAlon/blockchain-raisehub-tfg) | Bachelor thesis: crowdfunding platform with blockchain funding | Java · React · Docker · Ethereum |
+| [**Volunteer Platform**](https://volunteer.startglobal.org/) | Volunteer registration, shift planning and approvals for START Summit x Hack | Next.js · Drizzle · Tailwind |
+| [**START Global website**](https://www.startglobal.org/) | START Global's website, with Summit, Forge and award pages on Payload CMS | Next.js · Cloudflare Workers · Payload |
+| [**DeCash**](https://github.com/MateoGlzAlon/decash.link) | Shareable crypto payment links across chains, built at ETHGlobal Brussels | TypeScript · Solidity · Polygon AggLayer |
+| [**Agora minutes transcriber**](https://github.com/MateoGlzAlon/aegee-agora-minutes-transcriber) | Fully local Whisper pipeline that turns AEGEE Agora meeting recordings into transcripts | Python · Whisper · ffmpeg |
+| [**Credentia**](https://github.com/MateoGlzAlon/credentia-prototype) | Institution credentials on Ethereum via factory contracts | Solidity · Next.js |
+
+### 🧰 Stack
+
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/java/java-original.svg" alt="Java" title="Java" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/react/react-original.svg" alt="React" title="React" height="40">
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" height="40"></picture>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/python/python-original.svg" alt="Python" title="Python" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/go/go-original.svg" alt="Go" title="Go" height="40">
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/solidity/white"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/solidity/solidity-original.svg" alt="Solidity" title="Solidity" height="40"></picture>
+<br><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ethereum/white"><img src="https://cdn.simpleicons.org/ethereum" alt="Ethereum" title="Ethereum" height="40"></picture>
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/amazonwebservices/amazonwebservices-plain.svg" alt="AWS" title="AWS" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/git/git-original.svg" alt="Git" title="Git" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" height="40">
+</p>
