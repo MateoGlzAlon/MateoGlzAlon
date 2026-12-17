@@ -48,7 +48,6 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/go/go-original.svg" alt="Go" title="Go" height="40">
 &nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/solidity/white"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/solidity/solidity-original.svg" alt="Solidity" title="Solidity" height="40"></picture>
-<br><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ethereum/white"><img src="https://cdn.simpleicons.org/ethereum" alt="Ethereum" title="Ethereum" height="40"></picture>
 &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="40">
@@ -60,6 +59,8 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" height="40">
 &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/amazonwebservices/amazonwebservices-plain.svg" alt="AWS" title="AWS" height="40">
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" height="40">
 &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/git/git-original.svg" alt="Git" title="Git" height="40">
 &nbsp;&nbsp;
